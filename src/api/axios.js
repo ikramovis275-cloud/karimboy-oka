@@ -1,8 +1,8 @@
 import axios from 'axios';
 
 const api = axios.create({
-  // Produсtion (Render) uchun
-  baseURL: 'https://taxta-crm-8.onrender.com/api',
+  // Produced (Render) uchun
+  baseURL: 'https://karimboy-oka.onrender.com/api',
   // baseURL: 'http://localhost:5000/api',
   headers: { 'Content-Type': 'application/json' },
 });
